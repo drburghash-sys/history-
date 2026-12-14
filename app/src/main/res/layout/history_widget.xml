@@ -1,0 +1,5 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_root" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:padding="15dp" android:background="@drawable/widget_bg" android:layoutDirection="rtl">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="حدث في مثل هذا اليوم" android:textColor="#d5b77e" android:textSize="14sp" android:textStyle="bold"/>
+<TextView android:id="@+id/widget_date" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#c4d3cf" android:textSize="12sp"/>
+<TextView android:id="@+id/widget_event" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical|right" android:textColor="#ffffff" android:textSize="16sp" android:maxLines="5" android:ellipsize="end" android:text="افتح التطبيق لجلب الأحداث"/>
+</LinearLayout>
